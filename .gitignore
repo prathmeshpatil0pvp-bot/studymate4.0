@@ -1,0 +1,40 @@
+# Secrets & Firebase Config
+google-services.json
+**/google-services.json
+local.properties
+.env
+*.env
+.env.*
+!.env.example
+
+# Keystores & Signing
+*.jks
+*.keystore
+keystore.properties
+
+# Android / Gradle
+.gradle/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+.idea/
+*.iml
+captures/
+.cxx/
+.kotlin/
+
+# Firebase & Node.js
+node_modules/
+**/node_modules/
+**/dist/
+**/lib/
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# OS / Misc
+.DS_Store
+Thumbs.db
